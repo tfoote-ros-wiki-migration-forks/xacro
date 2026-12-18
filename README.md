@@ -3,11 +3,7 @@
 **Xacro is an XML macro language**
 
 With `xacro`, you can construct shorter and more readable XML files by using macros that expand to larger XML expressions.
-Recent documentation can be found in the [wiki](https://github.com/ros/xacro/wiki). For older releases, have a look at the [ROS wiki](http://wiki.ros.org/xacro).
-
-**Modern wiki: <https://github.com/ros/xacro/wiki>**
-
-------------------------------------------------------------------------
+Recent documentation can be found in the [wiki](https://github.com/ros/xacro/wiki). For older releases, see the documentation below, migrated from the [ROS wiki](http://wiki.ros.org/xacro).
 
 This package is most useful when working with large XML documents such
 as robot descriptions. It is heavily used in packages such as the
@@ -404,7 +400,7 @@ ${namespace.property}
 <xacro:property name="numbers" value="${[1,2,3,4]}"/>
 ```
 
- or loaded from [YAML](YAML%20Overview) files
+ or loaded from YAML files
 like so:
 
 
@@ -420,7 +416,7 @@ is an ideal candidate to be loaded from YAML.
 
 The xacro property loaded from a YAML file is treated as dictionary. So
 if `props.yaml` is loaded into the `props` xacro property (as above) and
-contains 
+contains
 
 ```
 val1: 10
@@ -468,7 +464,7 @@ endforeach(it)
 add_custom_target(media_files ALL DEPENDS ${world_files})
 ```
 
-: While this cmake code provides full control
+While this cmake code provides full control
 over the target name and build order, there is a conveniency macro too:
 
 
@@ -640,7 +636,7 @@ cd <path_to_xacro_file>
 check_urdf <(xacro model.xacro)
 ```
 
- Or: 
+ Or:
 
 ```
 xacro model.urdf.xacro > tmp.urdf && check_urdf tmp.urdf && rm tmp.urdf
